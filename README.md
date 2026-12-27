@@ -4,7 +4,7 @@
 
 **Маст-хэв скиллы для [Hermes Agent](https://github.com/NousResearch/hermes-agent).**
 
-Готовый набор из 21 скилла, которые стоит иметь каждому агенту Hermes. Закрывают 80% типовых задач: поиск и установка новых скиллов, создание собственных, защита git, база знаний, работа с документами, цвет и дизайн.
+Готовый набор из 22 скиллов, которые стоит иметь каждому агенту Hermes. Закрывают 80% типовых задач: поиск и установка новых скиллов, создание собственных, защита git, база знаний, работа с документами, цвет и дизайн.
 
 ## Как поставить
 
@@ -54,10 +54,20 @@ hooks:
 | **[sandboxed-output](skills/sandboxed-output/SKILL.md)** | большие выходы (логи, тесты, API) — через execute_code, в контекст только результаты (методология mksglu/context-mode, ELv2) |
 | **[dox-setup](skills/dox-setup/SKILL.md)** | self-documenting проекты: иерархия AGENTS.md ([agent0ai/dox](https://github.com/agent0ai/dox)) |
 | **[officecli](skills/officecli/SKILL.md)** | .docx/.xlsx/.pptx без установленного Office — один бинарник |
+| **[anydoc](skills/anydoc/SKILL.md)** | офисные документы (doc/docx/odt/rtf/epub/pdf/ppt/xls/csv) → Markdown — CLI firecrawl/anydoc |
 | **[grafity](skills/grafity/SKILL.md)** | код-граф репозитория (code-review-graph): кто вызывает функцию, blast radius, dead code — вместо чтения целых файлов |
 | **[color-expert](skills/color-expert/SKILL.md)** | база знаний по цвету: OKLCH/OKLab, гаммы, контраст WCAG/APCA, гармонии, микширование красок, имена цветов (185 референс-файлов, CC-BY-4.0) |
 | **[grill-me](skills/grill-me/SKILL.md)** + **[grilling](skills/grilling/SKILL.md)** | жёсткий допрос по плану/решению: раунды вопросов по дереву решений, факты ищет агент сам (delegate_task), решения — за юзером |
 | **[hash-tags](skills/hash-tags/SKILL.md)** | хэштеги в ответах и вики по словарю проекта: один тег в конце якорного сообщения |
+| **[cite-sources](skills/cite-sources/SKILL.md)** | ответ с опорой на внешние источники: ссылки на них в тексте |
+| **[knowledge-sources](skills/knowledge-sources/SKILL.md)** | происхождение каждого утверждения: факт / решение / вывод / гипотеза — видно в тексте |
+| **[hallmark](skills/hallmark/SKILL.md)** | дизайн новых сайтов и страниц, которые выглядят сделанными, а не сгенерированными |
+| **[humanizer](skills/humanizer/SKILL.md)** | английский текст без ИИ-штампов, с живым голосом |
+| **[humanizer-ru](skills/humanizer-ru/SKILL.md)** | русский текст без канцелярита и нейросетевой манеры, с сохранением смысла и голоса |
+| **[mempalace](skills/mempalace/SKILL.md)** | установка и эксплуатация MemPalace (локальная память-«дворец» / общий мозг инстансов) |
+| **[mempalace-recall](skills/mempalace-recall/SKILL.md)** | протокол «сначала ищи в дворце» — перед ответом про прошлое, людей и решения |
+| **[prompt-engineering-patterns](skills/prompt-engineering-patterns/SKILL.md)** | написание и отладка промптов: шаблоны, few-shot, структурированный вывод |
+| **[prompt-injection-defense](skills/prompt-injection-defense/SKILL.md)** | защита ИИ-систем от prompt-инъекций: входной контроль, разрешения на инструменты, изоляция |
 
 ## Структура
 
@@ -66,16 +76,28 @@ hooks:
 ├── banner.jpg
 ├── hooks/block-dangerous-git.sh
 └── skills/
-    ├── llm-wiki/
-    ├── security-audit/
-    ├── sandboxed-output/
-    ├── dox-setup/
-    ├── officecli/
-    ├── grafity/
+    ├── cite-sources/
     ├── color-expert/
+    ├── dox-setup/
+    ├── find-skills/
+    ├── grafity/
     ├── grill-me/
     ├── grilling/
-    └── hash-tags/
+    ├── hallmark/
+    ├── hash-tags/
+    ├── humanizer/
+    ├── humanizer-ru/
+    ├── knowledge-sources/
+    ├── llm-wiki/
+    ├── mempalace/
+    ├── mempalace-recall/
+    ├── officecli/
+    ├── anydoc/
+    ├── prompt-engineering-patterns/
+    ├── prompt-injection-defense/
+    ├── sandboxed-output/
+    ├── security-audit/
+    └── skill-creator/
 ```
 
 ## Лицензия
